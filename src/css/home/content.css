@@ -40,6 +40,15 @@
   text-shadow: .1rem .1rem .4rem var(--secondary-color);
 }
 
+.content-description {
+  display: grid;
+  gap: 1.6rem;
+}
+
+.content-actions {
+  margin-top: -2rem;
+}
+
 .image-container {
   width: 100%;
   display: flex;

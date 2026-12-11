@@ -1,66 +1,72 @@
-/* form {
-    margin: 0 auto;
-    width: 400px;
-    display: flex;
-    flex-direction: column;
-    padding-bottom: 50px;
-    justify-content: center;
-    height: 700px;
-    
+/* Página de contato: formulário que abre o WhatsApp e dados da equipe */
+.contact-grid {
+  display: grid;
+  gap: 4rem;
 }
-form h2 {
-    text-align: center;
-    padding: 50px 50px;
-    font-size: 2.5em;
-    font-family: 'Staatliches', cursive;
-    color: rgb(39,49,75);
-}
-form label {
-    padding: 3px;
-    font-size: 1.2em;
-    font-family: 'Barlow Semi condensed', sans-serif;
-    color: rgb(39,49,75);
-}
-form input {
-    margin-bottom: 20px;
-    padding: 6px;
-    border-radius: 7px;
-}
-form #descrição {
-    height: 100px;
-    padding: 3px;
-    top: 2px;
-}
-form #enviar {
-    background-color: rgb(45, 51, 83);;
-    font-size: 1.2em;
-    font-family: 'Barlow Semi condensed', sans-serif;
-    font-weight: 600;
-    color: white;
-    text-shadow: 1px 1px 2px black;
 
+.contact-form {
+  display: grid;
+  gap: 2rem;
+  padding: 2.8rem;
+  border-radius: 1.2rem;
+  background: var(--text-light-color);
+  box-shadow: 0 .4rem 1.6rem rgba(43, 47, 71, .12);
 }
-form #enviar:hover {
-    background-color: rgb(31, 34, 49);
-    cursor: pointer;
-    text-shadow: 1px 1px 2px black;
-}
- */
 
- section {
+.field {
+  display: grid;
+  gap: .6rem;
+}
+
+.field label {
+  font-weight: 600;
+}
+
+.field input,
+.field select,
+.field textarea {
   width: 100%;
-  height: 40rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: var(--secondary-color);
- }
+  padding: 1.2rem 1.4rem;
+  border: .1rem solid #c5ccd6;
+  border-radius: .8rem;
+  font: inherit;
+  color: var(--secondary-color);
+  background: #fff;
+}
 
- h1 {
-  color: var(--text-light-color);
-  font-family: var(--font-primary);
-  font-weight: 300;
- }
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--primary-color);
+  outline: .2rem solid rgba(0, 124, 226, .25);
+}
 
+.field [aria-invalid="true"] {
+  border-color: #c62828;
+}
 
+.field-error {
+  min-height: 1.8rem;
+  font-size: var(--font-size-xsmall);
+  color: #c62828;
+}
 
+.contact-info p {
+  margin-bottom: .8rem;
+}
+
+.contact-info h2:not(:first-child) {
+  margin-top: 2.8rem;
+}
+
+.contact-info a {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+@media screen and (min-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: start;
+  }
+}

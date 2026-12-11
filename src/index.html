@@ -1,124 +1,120 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
-  <title>ASKAE - Associação de Karate Equilíbrio</title>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" type="text/css" href="css/style.css">
-  <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
+  <title>ASKAE | Associação de Karatê Equilíbrio</title>
+  <meta name="description" content="Equipe de karatê no Mondubim, em Fortaleza. Treinos segunda, terça e quinta à noite.">
+  <link rel="icon" href="assets/logo/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
   <div class="social-media-bar-container desktop">
-    <ul class="social-media-bar-content desktop">
-      <li>
-        <a href="#" role="button" alt="Facebook">
-          <img class="social-media-bar-item" src="assets/social-media/facebook.png" alt="" />
-        </a>
-      </li>
-      <li>
-        <a href="#" role="button" alt="Instagram">
-          <img class="social-media-bar-item" src="assets/social-media/instagram.png" alt="" />
-        </a>
-      </li>
-      <li>
-        <a href="#" role="button" alt="YouTube">
-          <img class="social-media-bar-item" src="assets/social-media/youtube.png" alt="" />
-        </a>
-      </li>
-    </ul>
-  </div>
+      <ul class="social-media-bar-content desktop" aria-label="Redes sociais">
+        <li>
+          <a href="#" aria-label="ASKAE no Facebook" data-social="facebook">
+            <img class="social-media-bar-item" src="assets/social-media/facebook.png" alt="" width="25" height="25" />
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="ASKAE no Instagram" data-social="instagram">
+            <img class="social-media-bar-item" src="assets/social-media/instagram.png" alt="" width="25" height="25" />
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="ASKAE no YouTube" data-social="youtube">
+            <img class="social-media-bar-item" src="assets/social-media/youtube.png" alt="" width="25" height="25" />
+          </a>
+        </li>
+      </ul>
+    </div>
 
   <header class="header-container">
     <div class="header-logo-container">
       <div class="header-logo-content">
         <div class="header-logo-brand">
-          <a href="/" role="button" alt="Ir para a tela inicial">
-            <img class="header-logo-image" src="assets/logo/logo.png" alt="Brasão da equipe  ASKAE"
-              title="Brasão ASKAE" />
+          <a href="index.html" title="Ir para a página inicial">
+            <img class="header-logo-image" src="assets/logo/logo.png" alt="Brasão da equipe ASKAE" width="200" height="200" />
           </a>
         </div>
-        <div class="header-logo-divider"></div>
+        <div class="header-logo-divider" aria-hidden="true"></div>
         <div class="header-logo-title">
-          <a href="/" role="button" alt="Ir para a tela inicial" class="navbar-brand">
+          <a href="index.html" class="navbar-brand" title="Ir para a página inicial">
             <span class="title">ASKAE</span>
-            <p class="description">Associação de Karatê Equilíbrio</p>
+            <span class="description">Associação de Karatê Equilíbrio</span>
           </a>
         </div>
       </div>
     </div>
-    <nav class="header-menu" id="menu">
-      <button class="menu-button" type="button" id="menu-button">
-        <div class="icon-bar"></div>
-        <div class="icon-bar"></div>
-        <div class="icon-bar"></div>
+    <nav class="header-menu" id="menu" aria-label="Menu principal">
+      <button class="menu-button" type="button" id="menu-button" aria-controls="items" aria-expanded="false" aria-label="Abrir menu">
+        <span class="icon-bar" aria-hidden="true"></span>
+        <span class="icon-bar" aria-hidden="true"></span>
+        <span class="icon-bar" aria-hidden="true"></span>
       </button>
-      <menu class="menu-items" id="items">
+      <ul class="menu-items" id="items">
         <li class="nav-item active">
-          <a class="nav-link" href="index.html" role="button" alt="Tela inicial">
-            HOME
-          </a>
+          <a class="nav-link" href="index.html" title="Página inicial" aria-current="page">HOME</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="about.html" role="button" alt="Saiba mais informações sobre Askae">
-            SOBRE
-          </a>
+          <a class="nav-link" href="about.html" title="Saiba mais sobre a ASKAE">SOBRE</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="contact.html" role="button" alt="Entre em contato">
-            CONTATO
-          </a>
+          <a class="nav-link" href="contact.html" title="Fale com a ASKAE">CONTATO</a>
         </li>
-      </menu>
+      </ul>
       <div class="social-media-bar-container mobile">
-        <ul class="social-media-bar-content mobile">
-          <li>
-            <a href="#"">
-                <img 
-                  class=" social-media-bar-item" src="assets/social-media/facebook.png" alt="" />
-            </a>
-          </li>
-          <li>
-            <a href="#">
-              <img class="social-media-bar-item" src="assets/social-media/instagram.png" alt="" />
-            </a>
-          </li>
-          <li>
-            <a href="#">
-              <img class="social-media-bar-item" src="assets/social-media/youtube.png" alt="" />
-            </a>
-          </li>
-        </ul>
-      </div>
+      <ul class="social-media-bar-content mobile" aria-label="Redes sociais">
+        <li>
+          <a href="#" aria-label="ASKAE no Facebook" data-social="facebook">
+            <img class="social-media-bar-item" src="assets/social-media/facebook.png" alt="" width="25" height="25" />
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="ASKAE no Instagram" data-social="instagram">
+            <img class="social-media-bar-item" src="assets/social-media/instagram.png" alt="" width="25" height="25" />
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="ASKAE no YouTube" data-social="youtube">
+            <img class="social-media-bar-item" src="assets/social-media/youtube.png" alt="" width="25" height="25" />
+          </a>
+        </li>
+      </ul>
+    </div>
     </nav>
   </header>
 
-  <main>
-    <section class="carousel slide" data-ride="carousel" id="galeria">
+  <main id="conteudo">
+    <section class="carousel slide" data-ride="carousel" data-interval="5000" id="galeria" aria-label="Galeria de fotos da equipe">
       <ol class="carousel-indicators">
-        <li data-target="#galeria" data-slide-to="0" class="active"></li>
-        <li data-target="#galeria" data-slide-to="1"></li>
-        <li data-target="#galeria" data-slide-to="2"></li>
+        <li data-target="#galeria" data-slide-to="0" class="active" aria-label="Foto 1"></li>
+        <li data-target="#galeria" data-slide-to="1" aria-label="Foto 2"></li>
+        <li data-target="#galeria" data-slide-to="2" aria-label="Foto 3"></li>
       </ol>
 
       <div class="carousel-inner">
         <figure class="carousel-item active">
-          <img src="assets/carousel/beachtraining.jpg" alt="Treino na praia" />
+          <img src="assets/carousel/beachtraining.jpg" alt="Equipe treinando na praia" />
         </figure>
         <figure class="carousel-item">
-          <img src="assets/carousel/beachyokugeri.jpg" alt="Imagem de um menino executando um chute Yoku Geri no ar" />
+          <img src="assets/carousel/beachyokugeri.jpg" alt="Menino executando um chute yoko geri no ar" loading="lazy" />
         </figure>
         <figure class="carousel-item">
-          <img src="assets/carousel/meeting.jpg" alt="Um grupo de pessoas sentados na posição de seiza" />
+          <img src="assets/carousel/meeting.jpg" alt="Grupo de alunos sentados na posição seiza" loading="lazy" />
         </figure>
       </div>
       <a class="carousel-control-prev" href="#galeria" role="button" data-slide="prev">
         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Foto anterior</span>
       </a>
       <a class="carousel-control-next" href="#galeria" role="button" data-slide="next">
         <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Próxima foto</span>
       </a>
     </section>
 
@@ -128,12 +124,18 @@
           <h1>Associação de Karatê Equilíbrio</h1>
         </div>
         <div class="content-description">
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, quis! Illo nam, possimus ut quasi maiores
-            provident delectus explicabo non. Sit velit id, placeat quidem incidunt doloremque sapiente impedit ut!</p>
+          <p>A ASKAE é uma equipe de karatê do Mondubim, em Fortaleza. Os treinos acontecem três vezes por semana, à
+            noite, e reúnem alunos de várias idades em torno da disciplina, do respeito e do equilíbrio que dão nome
+            à associação.</p>
+          <p>Além dos treinos no dojô, a equipe também treina na praia e se reúne para encontros e exames de faixa.</p>
+        </div>
+        <div class="content-actions">
+          <a class="cta-button" href="contact.html">Quero treinar</a>
+          <a class="cta-button cta-button--ghost" href="about.html">Conhecer a equipe</a>
         </div>
       </article>
       <figure class="image-container">
-        <img src="assets/home/home.png" alt="Um desenho de um carateca" />
+        <img src="assets/home/home.png" alt="Ilustração de um carateca" loading="lazy" />
       </figure>
     </section>
   </main>
@@ -143,8 +145,8 @@
       <div class="column">
         <h2 class="footer-title">Endereço</h2>
         <div class="footer-description">
-          <p>Localização: Rua Um, 1121 Alto, Mondubim | Fortaleza-Ceará</p>
-          <p>Segunda, Terça e Quinta das 19hrs às 22hrs.</p>
+          <p>Rua Um, 1121, Alto, Mondubim, Fortaleza (CE)</p>
+          <p>Treinos: segunda, terça e quinta, das 19h às 22h.</p>
         </div>
       </div>
 
@@ -152,24 +154,23 @@
         <h2 class="footer-title">Contato</h2>
         <ul class="footer-contact-items">
           <li class="footer-contact-item">
-            <img class="contact-icon" src="assets/social-media/whatsapp.png" alt="" />
-            <a href="#" role="button">(85) 997146721</a>
+            <img class="contact-icon" src="assets/social-media/whatsapp.png" alt="" width="20" height="20" />
+            <a href="https://wa.me/5585997146721" target="_blank" rel="noopener noreferrer">(85) 99714-6721</a>
           </li>
           <li class="footer-contact-item">
-            <img class="contact-icon" src="assets/social-media/email.png" alt="" />
-            <a href="#" role="button">askae@contato.com</a>
+            <img class="contact-icon" src="assets/social-media/email.png" alt="" width="20" height="20" />
+            <a href="mailto:askae@contato.com">askae@contato.com</a>
           </li>
         </ul>
       </div>
     </address>
 
     <small class="all-rights">
-      &copy; Copyright 2022 - Andre Alves todos os direitos reservados.
+      &copy;&nbsp;<span data-current-year>2024</span>&nbsp;ASKAE. Desenvolvido por Andre Alves.
     </small>
   </footer>
 
-
-  <script src="js/menu.js"></script>
+  <script type="module" src="js/main.js"></script>
   <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
     integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
     crossorigin="anonymous"></script>
