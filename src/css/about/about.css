@@ -1,14 +1,85 @@
-section {
-  width: 100%;
-  height: 40rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: var(--secondary-color);
- }
-
- h1 {
+/* Estilos compartilhados das páginas internas (Sobre e Contato) */
+.page-hero {
+  padding: 6rem 2rem;
+  text-align: center;
+  background-image: var(--gradient-color);
   color: var(--text-light-color);
+}
+
+.page-hero h1 {
+  font-family: var(--font-logo);
+  font-size: var(--font-size-xlage);
+  font-weight: 400;
+  text-shadow: .1rem .1rem .4rem var(--secondary-color);
+}
+
+.page-hero p {
+  max-width: 60ch;
+  margin: 1.2rem auto 0;
   font-family: var(--font-primary);
-  font-weight: 300;
- }
+  font-size: var(--font-size-small);
+}
+
+.page-section {
+  width: min(110rem, 100%);
+  margin: 0 auto;
+  padding: 5rem 2rem;
+  font-family: var(--font-primary);
+  font-size: var(--font-size-small);
+  color: var(--secondary-color);
+}
+
+.page-section h2 {
+  margin-bottom: 1.2rem;
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-large);
+  font-weight: 700;
+}
+
+.about-grid {
+  display: grid;
+  gap: 2.4rem;
+}
+
+.about-card {
+  padding: 2.8rem;
+  border-radius: 1.2rem;
+  background: var(--text-light-color);
+  box-shadow: 0 .4rem 1.6rem rgba(43, 47, 71, .12);
+}
+
+.about-list {
+  display: grid;
+  gap: .8rem;
+}
+
+.about-gallery {
+  display: grid;
+  gap: 1.6rem;
+  margin: 4rem 0;
+}
+
+.about-gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 1.2rem;
+}
+
+.content-actions--center {
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .about-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .about-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page-hero h1 {
+    font-size: 4.8rem;
+  }
+}

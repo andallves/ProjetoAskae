@@ -29,20 +29,24 @@ Desenvolvido em:
 
 
 
-<h2>Getting Started</h2>
+<h2>Como rodar</h2>
+
+Requer Node.js 18 ou mais recente.
 
     npm install
+    npm run dev      # servidor local com recarregamento (Vite) servindo a pasta src
+    npm test         # testes unitários (Vitest + jsdom)
 
-First, run the development server:
+As páginas também abrem com qualquer servidor estático apontado para `src/`. Abrir o `index.html` direto pelo
+navegador (`file://`) não carrega os scripts, porque eles são módulos ES.
 
-    npm run dev
-    # or
-    yarn dev
-    # or
-    pnpm dev
-    # or
-    bun dev
+<h2>Estrutura</h2>
 
+- `src/index.html`, `src/about.html`, `src/contact.html`: páginas
+- `src/js/menu.js`: menu lateral (abre e fecha pelo botão, Esc, clique fora ou num link)
+- `src/js/contact.js`: validação do formulário de contato e montagem da mensagem do WhatsApp
+- `src/js/main.js`: ponto de entrada de todas as páginas
+- `tests/`: testes do menu, do formulário e da integridade das páginas (links, imagens, acessibilidade)
 
 <h2>Author</h2>
 <table>
